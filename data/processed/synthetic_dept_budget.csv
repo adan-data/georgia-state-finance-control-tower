@@ -1,0 +1,36 @@
+fiscal_year,department,budget_billion_usd,actual_billion_usd,execution_rate,variance_pct,yoy_budget_change_pct
+2019,DFCS,1.669,1.642,98.38,-1.62,
+2019,DAS,0.706,0.683,96.74,-3.26,
+2019,Safe Harbor,0.064,0.068,106.25,6.25,
+2019,Office of Family Independence,0.449,0.439,97.77,-2.23,
+2019,Child Support Services,0.321,0.3,93.46,-6.54,
+2020,DFCS,1.758,1.773,100.85,0.85,5.33
+2020,DAS,0.744,0.722,97.04,-2.96,5.38
+2020,Safe Harbor,0.068,0.074,108.82,8.82,6.25
+2020,Office of Family Independence,0.473,0.459,97.04,-2.96,5.35
+2020,Child Support Services,0.338,0.334,98.82,-1.18,5.3
+2021,DFCS,1.846,1.84,99.67,-0.33,5.01
+2021,DAS,0.781,0.777,99.49,-0.51,4.97
+2021,Safe Harbor,0.071,0.078,109.86,9.86,4.41
+2021,Office of Family Independence,0.497,0.502,101.01,1.01,5.07
+2021,Child Support Services,0.355,0.34,95.77,-4.23,5.03
+2022,DFCS,1.934,1.939,100.26,0.26,4.77
+2022,DAS,0.818,0.809,98.9,-1.1,4.74
+2022,Safe Harbor,0.074,0.064,86.49,-13.51,4.23
+2022,Office of Family Independence,0.521,0.529,101.54,1.54,4.83
+2022,Child Support Services,0.372,0.358,96.24,-3.76,4.79
+2023,DFCS,2.054,2.003,97.52,-2.48,6.2
+2023,DAS,0.869,0.849,97.7,-2.3,6.23
+2023,Safe Harbor,0.079,0.079,100.0,0.0,6.76
+2023,Office of Family Independence,0.553,0.548,99.1,-0.9,6.14
+2023,Child Support Services,0.395,0.383,96.96,-3.04,6.18
+2024,DFCS,2.174,2.131,98.02,-1.98,5.84
+2024,DAS,0.92,0.906,98.48,-1.52,5.87
+2024,Safe Harbor,0.084,0.09,107.14,7.14,6.33
+2024,Office of Family Independence,0.585,0.572,97.78,-2.22,5.79
+2024,Child Support Services,0.418,0.407,97.37,-2.63,5.82
+2025,DFCS,2.298,2.251,97.95,-2.05,5.7
+2025,DAS,0.972,0.935,96.19,-3.81,5.65
+2025,Safe Harbor,0.088,0.088,100.0,0.0,4.76
+2025,Office of Family Independence,0.619,0.59,95.32,-4.68,5.81
+2025,Child Support Services,0.442,0.433,97.96,-2.04,5.74

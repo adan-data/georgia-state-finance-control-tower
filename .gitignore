@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+logs/*.log
+*.log
+*.tmp
+*.temp
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+artifacts/*.csv
+artifacts/*.json
+artifacts/*.txt
+
+# Data quality outputs
+data_quality/*.csv
+data_quality/*.json
+
+# Models
+models/*.joblib
+models/*.pkl
+
+# Streamlit
+.streamlit/
+
+# Local raw files / downloads
+raw_data/
+tmp/
